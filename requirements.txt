@@ -1,0 +1,8 @@
+langgraph
+langchain
+dotenv
+langchain_core
+langchain_google_genai
+streamlit
+langchain-groq
+langgraph-checkpoint-sqlite
